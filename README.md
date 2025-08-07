@@ -16,17 +16,6 @@ The microservice was developed using:
 - SQL for schema creation and archiving
 - University hosting on `web.socem.plymouth.ac.uk`
 
-## 🗂 Repository Structure
-
-📁 / (root)  
-├── app.py  
-├── schema.sql  
-├── archive.sql  
-├── requirements.txt  
-├── README.md  
-├── tests/  
-└── docs/
-
 ## 🔧 Setup Instructions
 
 1. Clone this repository  
@@ -34,9 +23,6 @@ The microservice was developed using:
 3. Install dependencies: `pip install -r requirements.txt`  
 4. Run the app: `python app.py`
 
-## 🔗 Deployed Service  
-[Insert your deployment link here]
-
 ## 👥 Contributors  
-- Name: [Your Full Name]  
-- Student ID: [Your ID]
+- Name: Ethan Darragh
+
