@@ -1,0 +1,1 @@
+echo -e "flask\npsycopg2-binary" > requirements.txt

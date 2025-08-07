@@ -1,0 +1,9 @@
+CREATE SCHEMA IF NOT EXISTS CW2;
+
+CREATE TABLE IF NOT EXISTS CW2.comments (
+    comment_id SERIAL PRIMARY KEY,
+    user_id INT NOT NULL,
+    trail_id INT NOT NULL,
+    comment_text TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
